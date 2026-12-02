@@ -1,1 +1,633 @@
-<link rel="icon" type="image/jpg" href="../images/chocolat/logo.jpg">
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impression 3D &amp; Prototypage — Portfolio</title>
+
+    <!-- Google Fonts (Inter & Nunito Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <!-- Iconify -->
+    <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+
+    <!-- Feuille de style principale & complémentaire -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="impression-3d.css">
+</head>
+<body>
+
+    <!-- ================= HERO BANNER ================= -->
+    <section class="print3d-hero">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7" data-aos="fade-up">
+                    <div class="hero-badge-pill mb-3">
+                        <iconify-icon icon="mdi:printer-3d-nozzle"></iconify-icon>
+                        <span>Conception CAO • Impression Résine MSLA • Post-Traitement</span>
+                    </div>
+                    <h1 class="text-white mb-4">De la modélisation 3D à l'objet <span class="text-accent">tangible</span></h1>
+                    <p class="lead-paragraph text-cream-muted mb-4">
+                        Entre ingénierie mécanique à l'ENSEEIHT, prototypage pour la robotique et création de figurines sur mesure, l'impression 3D relie mes compétences numériques au monde physique avec une précision micrométrique.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3 mb-5">
+                        <a href="#galerie-3d" class="btn btn-primary btn-lg d-inline-flex align-items-center gap-2">
+                            <iconify-icon icon="mdi:view-grid-outline"></iconify-icon>
+                            <span>Explorer mes créations</span>
+                        </a>
+                        <a href="#atelier-3d" class="btn btn-outline-primary d-inline-flex align-items-center gap-2">
+                            <iconify-icon icon="mdi:cog-outline"></iconify-icon>
+                            <span>Voir mon setup</span>
+                        </a>
+                    </div>
+
+                    <!-- Indicateurs clés -->
+                    <div class="row g-3 hero-stats-row">
+                        <div class="col-4">
+                            <div class="stat-card-dark">
+                                <span class="stat-number">12K</span>
+                                <span class="stat-label">Résolution MSLA</span>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="stat-card-dark">
+                                <span class="stat-number">0.03<small>mm</small></span>
+                                <span class="stat-label">Hauteur de couche</span>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="stat-card-dark">
+                                <span class="stat-number">360°</span>
+                                <span class="stat-label">CAO au Peint main</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Visuel principal droite -->
+                <div class="col-lg-5" data-aos="fade-up" data-aos-delay="150">
+                    <div class="hero-visual-frame">
+                        <img src="https://images.unsplash.com/photo-1631541909061-71e349d1f203?auto=format&fit=crop&w=900&q=80"
+                             alt="Impression 3D haute précision"
+                             class="img-fluid rounded-4 hero-showcase-img">
+                        <div class="floating-spec-card">
+                            <iconify-icon icon="mdi:cube-scan" class="floating-spec-icon"></iconify-icon>
+                            <div>
+                                <strong class="d-block text-dark-custom">Elegoo Saturn 3 Ultra</strong>
+                                <small class="text-muted">Workflow Résine 8K &amp; ABS-Like</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PIPELINE DE CRÉATION ================= -->
+    <section class="py-5 my-4">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-kicker">Méthodologie</span>
+                <h2 class="mt-2">Mon flux de fabrication en 4 étapes</h2>
+                <p class="mx-auto" style="max-width: 650px;">
+                    Chaque pièce suit un processus rigoureux alliant tolérances mécaniques, optimisation des supports et finitions soignées.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Étape 1 -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="50">
+                    <div class="pipeline-card h-100">
+                        <div class="pipeline-top">
+                            <span class="pipeline-step">01</span>
+                            <div class="pipeline-icon-wrap">
+                                <iconify-icon icon="mdi:vector-square"></iconify-icon>
+                            </div>
+                        </div>
+                        <h3>CAO &amp; Sculpt 3D</h3>
+                        <p>Modélisation paramétrique de pièces techniques et sculpture organique de personnages ou accessoires.</p>
+                        <div class="tool-tags-wrap mt-auto">
+                            <span class="tool-pill">SolidWorks</span>
+                            <span class="tool-pill">Blender</span>
+                            <span class="tool-pill">Blockbench</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Étape 2 -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="120">
+                    <div class="pipeline-card h-100">
+                        <div class="pipeline-top">
+                            <span class="pipeline-step">02</span>
+                            <div class="pipeline-icon-wrap">
+                                <iconify-icon icon="mdi:layers-triple-outline"></iconify-icon>
+                            </div>
+                        </div>
+                        <h3>Slicing &amp; Supports</h3>
+                        <p>Orientation stratégique à 45°, évidage, perçage de drainage et placement de supports fins pour préserver les détails.</p>
+                        <div class="tool-tags-wrap mt-auto">
+                            <span class="tool-pill">Chitubox</span>
+                            <span class="tool-pill">Lychee Slicer</span>
+                            <span class="tool-pill">Bambu Studio</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Étape 3 -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="190">
+                    <div class="pipeline-card h-100">
+                        <div class="pipeline-top">
+                            <span class="pipeline-step">03</span>
+                            <div class="pipeline-icon-wrap">
+                                <iconify-icon icon="mdi:printer-3d"></iconify-icon>
+                            </div>
+                        </div>
+                        <h3>Impression Résine</h3>
+                        <p>Photopolymérisation UV haute résolution adaptée au besoin : détails extrêmes ou résistance mécanique.</p>
+                        <div class="tool-tags-wrap mt-auto">
+                            <span class="tool-pill">Saturn 3 Ultra</span>
+                            <span class="tool-pill">8K Water-Wash</span>
+                            <span class="tool-pill">ABS-Like</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Étape 4 -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="260">
+                    <div class="pipeline-card h-100">
+                        <div class="pipeline-top">
+                            <span class="pipeline-step">04</span>
+                            <div class="pipeline-icon-wrap">
+                                <iconify-icon icon="mdi:palette-outline"></iconify-icon>
+                            </div>
+                        </div>
+                        <h3>Curing &amp; Peinture</h3>
+                        <p>Nettoyage, polymérisation UV finale, ponçage de précision, sous-couche et mise en peinture maquette.</p>
+                        <div class="tool-tags-wrap mt-auto">
+                            <span class="tool-pill">Mercury Plus V3</span>
+                            <span class="tool-pill">Vallejo</span>
+                            <span class="tool-pill">Tamiya / AK</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="mid-break container">
+
+    <!-- ================= GALERIE VISUELLE DES RÉALISATIONS ================= -->
+    <section id="galerie-3d" class="py-5 my-4">
+        <div class="container">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-5" data-aos="fade-up">
+                <div>
+                    <span class="section-kicker">Réalisations</span>
+                    <h2 class="mt-2 mb-0">Projets &amp; Prototypes marquants</h2>
+                </div>
+
+                <!-- Boutons de filtre cohérents avec styles.css -->
+                <div class="mt-3 mt-md-0 d-flex flex-wrap gap-2" id="portfolio-filters">
+                    <button class="filter-button active" data-filter="all">Tout</button>
+                    <button class="filter-button" data-filter="figurine">Figurines &amp; Pop Culture</button>
+                    <button class="filter-button" data-filter="meca">Mécanique &amp; Robotique</button>
+                    <button class="filter-button" data-filter="custom">Custom &amp; Accessoires</button>
+                </div>
+            </div>
+
+            <div class="row g-4" id="projects-grid">
+                <!-- Projet 1 : Locomotive & Frères Dalton -->
+                <div class="col-md-6 col-lg-4 project-card-col" data-category="figurine" data-aos="fade-up">
+                    <article class="visual-project-card h-100">
+                        <div class="image-holder project-thumb-wrap">
+                            <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=80"
+                                 alt="Assemblage locomotive et figurines"
+                                 class="post-image">
+                            <span class="project-cat-badge">Assemblage Multi-Pièces</span>
+                        </div>
+                        <div class="p-4 d-flex flex-column flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="project-meta-tag">
+                                    <iconify-icon icon="mdi:account-group-outline"></iconify-icon> Projet Collaboratif
+                                </span>
+                                <span class="project-res-tag">CAO + Sculpt</span>
+                            </div>
+                            <h3 class="mb-2">Locomotive &amp; Frères Dalton</h3>
+                            <p class="mb-3">
+                                Conception complète d'une scène articulée : châssis mécanique de locomotive modélisé sous SolidWorks et personnages sculptés sous Blender avant découpe multi-pièces.
+                            </p>
+                            <div class="tool-tags-wrap mb-4">
+                                <span class="tool-pill">SolidWorks</span>
+                                <span class="tool-pill">Blender</span>
+                                <span class="tool-pill">Bambu Studio</span>
+                            </div>
+                            <button type="button"
+                                    class="icon-link border-0 bg-transparent p-0 mt-auto text-start fw-bold open-project-modal"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#projectDetailModal"
+                                    data-title="Locomotive &amp; Frères Dalton"
+                                    data-category="Figurines &amp; Assemblage Mécanique"
+                                    data-tools="SolidWorks, Blender, Bambu Studio"
+                                    data-material="Résine ABS-Like &amp; Filament haute précision"
+                                    data-details="Répartition des rôles sur la modélisation des corps, des visages expressifs et de l'architecture mécanique de la locomotive avec jeux d'assemblage calibrés pour un emboîtement net.">
+                                Détails techniques &rarr;
+                            </button>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Projet 2 : Katana Shusui — Zorojuro -->
+                <div class="col-md-6 col-lg-4 project-card-col" data-category="figurine" data-aos="fade-up" data-aos-delay="80">
+                    <article class="visual-project-card h-100">
+                        <div class="image-holder project-thumb-wrap">
+                            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80"
+                                 alt="Katana miniature haute précision"
+                                 class="post-image">
+                            <span class="project-cat-badge">Résine 8K</span>
+                        </div>
+                        <div class="p-4 d-flex flex-column flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="project-meta-tag">
+                                    <iconify-icon icon="mdi:sword"></iconify-icon> Accessoire Figurine
+                                </span>
+                                <span class="project-res-tag">0.03 mm</span>
+                            </div>
+                            <h3 class="mb-2">Katana Shusui (Zorojuro)</h3>
+                            <p class="mb-3">
+                                Modélisation et impression résine haute définition du sabre Shusui pour figurine One Piece, avec tsuba ajourée, fourreau détaillé et peinture métallisée.
+                            </p>
+                            <div class="tool-tags-wrap mb-4">
+                                <span class="tool-pill">Saturn 3 Ultra</span>
+                                <span class="tool-pill">Résine 8K Grey</span>
+                                <span class="tool-pill">AK Interactive</span>
+                            </div>
+                            <button type="button"
+                                    class="icon-link border-0 bg-transparent p-0 mt-auto text-start fw-bold open-project-modal"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#projectDetailModal"
+                                    data-title="Katana Shusui — Figurine Roronoa Zoro"
+                                    data-category="Accessoire de collection haute précision"
+                                    data-tools="Blender, Chitubox, Elegoo Saturn 3 Ultra"
+                                    data-material="Elegoo Space Grey 8K Water-Washable"
+                                    data-details="Orientation inclinée pour éviter toute déformation de la lame fine, supports micro-pointes sur le tranchant et finition au pinceau avec peintures acryliques Vallejo et AK Interactive.">
+                                Détails techniques &rarr;
+                            </button>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Projet 3 : Pièces Club Robot ENSEEIHT -->
+                <div class="col-md-6 col-lg-4 project-card-col" data-category="meca" data-aos="fade-up" data-aos-delay="160">
+                    <article class="visual-project-card h-100">
+                        <div class="image-holder project-thumb-wrap">
+                            <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=800&q=80"
+                                 alt="Prototypage mécanique robotique"
+                                 class="post-image">
+                            <span class="project-cat-badge">Robotique</span>
+                        </div>
+                        <div class="p-4 d-flex flex-column flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="project-meta-tag">
+                                    <iconify-icon icon="mdi:robot-industrial-outline"></iconify-icon> Club Robot N7
+                                </span>
+                                <span class="project-res-tag">ABS-Like</span>
+                            </div>
+                            <h3 class="mb-2">Supports Capteurs &amp; Actionneurs</h3>
+                            <p class="mb-3">
+                                Prototypage rapide d'interfaces mécaniques, supports de capteurs électroniques et carters sur mesure pour les robots de compétition de l'ENSEEIHT.
+                            </p>
+                            <div class="tool-tags-wrap mb-4">
+                                <span class="tool-pill">SolidWorks</span>
+                                <span class="tool-pill">Sunlu ABS-Like</span>
+                                <span class="tool-pill">Tolérances ISO</span>
+                            </div>
+                            <button type="button"
+                                    class="icon-link border-0 bg-transparent p-0 mt-auto text-start fw-bold open-project-modal"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#projectDetailModal"
+                                    data-title="Supports Capteurs &amp; Pièces Mécaniques — Club Robot"
+                                    data-category="Ingénierie &amp; Robotique (ENSEEIHT)"
+                                    data-tools="SolidWorks, Lychee Slicer, Elegoo Saturn 3 Ultra"
+                                    data-material="Résine Sunlu ABS-Like haute résilience"
+                                    data-details="Conception paramétrique intégrant les perçages de visserie, passages de câbles et contraintes d'encombrement des cartes électroniques embarquées.">
+                                Détails techniques &rarr;
+                            </button>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Projet 4 : Customisation Gunpla HG -->
+                <div class="col-md-6 col-lg-4 project-card-col" data-category="custom" data-aos="fade-up">
+                    <article class="visual-project-card h-100">
+                        <div class="image-holder project-thumb-wrap">
+                            <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=800&q=80"
+                                 alt="Customisation maquette Gunpla"
+                                 class="post-image">
+                            <span class="project-cat-badge">Kitbash &amp; Détails</span>
+                        </div>
+                        <div class="p-4 d-flex flex-column flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="project-meta-tag">
+                                    <iconify-icon icon="mdi:wrench-outline"></iconify-icon> Gunpla HG 1/144
+                                </span>
+                                <span class="project-res-tag">12K MSLA</span>
+                            </div>
+                            <h3 class="mb-2">Pièces Custom Gundam F91</h3>
+                            <p class="mb-3">
+                                Création de propulseurs additionnels, plaques d'armure et armes personnalisées à l'échelle 1/144 pour enrichir des maquettes High Grade.
+                            </p>
+                            <div class="tool-tags-wrap mb-4">
+                                <span class="tool-pill">SolidWorks</span>
+                                <span class="tool-pill">Outils Stedi</span>
+                                <span class="tool-pill">Tamiya / Vallejo</span>
+                            </div>
+                            <button type="button"
+                                    class="icon-link border-0 bg-transparent p-0 mt-auto text-start fw-bold open-project-modal"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#projectDetailModal"
+                                    data-title="Pièces Custom &amp; Armement — Gunpla HG"
+                                    data-category="Modélisme &amp; Customisation"
+                                    data-tools="SolidWorks, Chitubox, Outillage Stedi"
+                                    data-material="Elegoo Space Grey 8K Water-Washable"
+                                    data-details="Modélisation de connecteurs 3 mm compatibles avec les articulations Bandai High Grade, ponçage fin et peinture de précision.">
+                                Détails techniques &rarr;
+                            </button>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Projet 5 : Médiators de guitare 1.5 mm -->
+                <div class="col-md-6 col-lg-4 project-card-col" data-category="custom" data-aos="fade-up" data-aos-delay="80">
+                    <article class="visual-project-card h-100">
+                        <div class="image-holder project-thumb-wrap">
+                            <img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=800&q=80"
+                                 alt="Médiators de guitare imprimés en 3D"
+                                 class="post-image">
+                            <span class="project-cat-badge">Objet Fonctionnel</span>
+                        </div>
+                        <div class="p-4 d-flex flex-column flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="project-meta-tag">
+                                    <iconify-icon icon="mdi:guitar-pick-outline"></iconify-icon> Musique &amp; Ergonomie
+                                </span>
+                                <span class="project-res-tag">1.5 mm</span>
+                            </div>
+                            <h3 class="mb-2">Médiators Guitare Metal 1.5 mm</h3>
+                            <p class="mb-3">
+                                Design ergonomique de médiators rigides avec grip texturé et chanfrein d'attaque optimisé pour le jeu rapide en guitare metal.
+                            </p>
+                            <div class="tool-tags-wrap mb-4">
+                                <span class="tool-pill">SolidWorks</span>
+                                <span class="tool-pill">Sunlu ABS-Like</span>
+                                <span class="tool-pill">Grip Texturé</span>
+                            </div>
+                            <button type="button"
+                                    class="icon-link border-0 bg-transparent p-0 mt-auto text-start fw-bold open-project-modal"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#projectDetailModal"
+                                    data-title="Médiators de Guitare 1.5 mm sur mesure"
+                                    data-category="Prototypage Fonctionnel"
+                                    data-tools="SolidWorks, Lychee Slicer"
+                                    data-material="Résine Sunlu ABS-Like haute rigidité"
+                                    data-details="Itérations successives sur l'angle du biseau d'attaque et le relief antidérapant central afin d'obtenir une attaque nette et durable sur les cordes.">
+                                Détails techniques &rarr;
+                            </button>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Projet 6 : Créatures Low-Poly & Modèles Blockbench -->
+                <div class="col-md-6 col-lg-4 project-card-col" data-category="figurine" data-aos="fade-up" data-aos-delay="160">
+                    <article class="visual-project-card h-100">
+                        <div class="image-holder project-thumb-wrap">
+                            <img src="https://images.unsplash.com/photo-1614729939124-032f0b56c9ce?auto=format&fit=crop&w=800&q=80"
+                                 alt="Modélisation 3D low-poly et figurine"
+                                 class="post-image">
+                            <span class="project-cat-badge">Du Jeu au Réel</span>
+                        </div>
+                        <div class="p-4 d-flex flex-column flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="project-meta-tag">
+                                    <iconify-icon icon="mdi:cube-outline"></iconify-icon> Blockbench &rarr; STL
+                                </span>
+                                <span class="project-res-tag">Low-Poly</span>
+                            </div>
+                            <h3 class="mb-2">Créatures &amp; Modèles Voxel</h3>
+                            <p class="mb-3">
+                                Conversion de modèles 3D créés pour mes datapacks (Invizimals) en figurines physiques imprimables, du maillage texturé au modèle solide.
+                            </p>
+                            <div class="tool-tags-wrap mb-4">
+                                <span class="tool-pill">Blockbench</span>
+                                <span class="tool-pill">Blender</span>
+                                <span class="tool-pill">Chitubox</span>
+                            </div>
+                            <button type="button"
+                                    class="icon-link border-0 bg-transparent p-0 mt-auto text-start fw-bold open-project-modal"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#projectDetailModal"
+                                    data-title="Conversion de Modèles Blockbench en Figurines"
+                                    data-category="Modélisation 3D &amp; Création Numérique"
+                                    data-tools="Blockbench, Blender, Chitubox"
+                                    data-material="Elegoo Space Grey 8K Water-Washable"
+                                    data-details="Nettoyage du maillage, fusion des volumes non-manifold sous Blender et impression résine pour donner vie aux créatures modélisées numériquement.">
+                                Détails techniques &rarr;
+                            </button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="mid-break container">
+
+    <!-- ================= ATELIER MATÉRIEL & MATÉRIAUX ================= -->
+    <section id="atelier-3d" class="py-5 my-4">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-kicker">Équipement &amp; Matériaux</span>
+                <h2 class="mt-2">Mon atelier d'impression résine</h2>
+            </div>
+
+            <div class="row g-4 align-items-stretch">
+                <!-- Colonne Machines -->
+                <div class="col-lg-6" data-aos="fade-up">
+                    <div class="workshop-panel h-100">
+                        <div class="d-flex align-items-center gap-3 mb-4">
+                            <div class="panel-icon-circle">
+                                <iconify-icon icon="mdi:printer-3d-nozzle-outline"></iconify-icon>
+                            </div>
+                            <div>
+                                <h3 class="mb-0">Hardware &amp; Post-Traitement</h3>
+                                <small class="text-muted">Chaîne complète de production à domicile</small>
+                            </div>
+                        </div>
+
+                        <div class="hardware-item mb-3">
+                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                <strong>Elegoo Saturn 3 Ultra (12K)</strong>
+                                <span class="badge-accent-soft">Imprimante MSLA</span>
+                            </div>
+                            <p class="mb-0">Écran monochrome 10 pouces 12K (19&times;24 &mu;m) avec film ACF haute vitesse pour des surfaces lisses et des arêtes nettes.</p>
+                        </div>
+
+                        <div class="hardware-item mb-3">
+                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                <strong>Elegoo Mercury Plus V3.0</strong>
+                                <span class="badge-accent-soft">Wash &amp; Cure</span>
+                            </div>
+                            <p class="mb-0">Station dédiée au lavage homogène par vortex et à la polymérisation UV rotative à 360° pour stabiliser les pièces.</p>
+                        </div>
+
+                        <div class="hardware-item">
+                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                <strong>Outillage Maquette &amp; Peinture</strong>
+                                <span class="badge-accent-soft">Finition</span>
+                            </div>
+                            <p class="mb-0">Pinces de précision et limes Stedi, apprêts et peintures acryliques Tamiya, Vallejo (Prince August) et AK Interactive.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Colonne Résines & Propriétés (avec barres visuelles du thème) -->
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="120">
+                    <div class="workshop-panel workshop-panel-dark h-100">
+                        <div class="d-flex align-items-center gap-3 mb-4">
+                            <div class="panel-icon-circle">
+                                <iconify-icon icon="mdi:flask-outline"></iconify-icon>
+                            </div>
+                            <div>
+                                <h3 class="text-white mb-0">Choix des Résines &amp; Écoconception</h3>
+                                <small class="text-cream-muted">Sélection adaptée à chaque contrainte mécanique ou esthétique</small>
+                            </div>
+                        </div>
+
+                        <!-- Résine 1 -->
+                        <div class="resin-spec-card mb-4">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <strong class="text-white">Elegoo Space Grey 8K (Water-Washable)</strong>
+                                <span class="text-accent fw-bold">Haute Précision</span>
+                            </div>
+                            <p class="text-cream-muted mb-3">
+                                Lavable à l'eau : supprime l'usage de solvants chimiques (IPA) tout en capturant les micro-détails de figurines et maquettes.
+                            </p>
+                            <div class="mb-2">
+                                <div class="d-flex justify-content-between small text-cream-muted mb-1">
+                                    <span>Finesse des détails</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="skill-bar-track">
+                                    <div class="skill-bar-fill" style="width: 95%;"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Résine 2 -->
+                        <div class="resin-spec-card">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <strong class="text-white">Sunlu ABS-Like</strong>
+                                <span class="text-accent fw-bold">Résistance Mécanique</span>
+                            </div>
+                            <p class="text-cream-muted mb-3">
+                                Résistance accrue aux chocs et à la flexion pour les pièces fonctionnelles, assemblages mécaniques et supports robotiques.
+                            </p>
+                            <div>
+                                <div class="d-flex justify-content-between small text-cream-muted mb-1">
+                                    <span>Robustesse &amp; ténacité</span>
+                                    <span>88%</span>
+                                </div>
+                                <div class="skill-bar-track">
+                                    <div class="skill-bar-fill" style="width: 88%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= MODALE DÉTAILS PROJET ================= -->
+    <div class="modal fade" id="projectDetailModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 rounded-4 overflow-hidden" style="background-color: var(--secondary-color);">
+                <div class="modal-header border-0 text-white" style="background-color: var(--dark-color);">
+                    <div>
+                        <span class="small text-accent fw-bold d-block" id="modalProjectCategory">Catégorie</span>
+                        <h4 class="modal-title mb-0" id="modalProjectTitle">Titre du projet</h4>
+                    </div>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fermer"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <div class="mb-3">
+                        <strong class="d-block text-dark-custom mb-1">
+                            <iconify-icon icon="mdi:tools" class="text-accent me-1"></iconify-icon> Logiciels &amp; Équipement :
+                        </strong>
+                        <p class="mb-0" id="modalProjectTools"></p>
+                    </div>
+                    <div class="mb-3">
+                        <strong class="d-block text-dark-custom mb-1">
+                            <iconify-icon icon="mdi:flask-outline" class="text-accent me-1"></iconify-icon> Matériau utilisé :
+                        </strong>
+                        <p class="mb-0" id="modalProjectMaterial"></p>
+                    </div>
+                    <div>
+                        <strong class="d-block text-dark-custom mb-1">
+                            <iconify-icon icon="mdi:clipboard-text-outline" class="text-accent me-1"></iconify-icon> Approche technique :
+                        </strong>
+                        <p class="mb-0" id="modalProjectDetails"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS & AOS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 750,
+            once: true
+        });
+
+        // Filtrage de la galerie
+        const filterButtons = document.querySelectorAll('#portfolio-filters .filter-button');
+        const projectCards = document.querySelectorAll('.project-card-col');
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.getAttribute('data-filter');
+                projectCards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Remplissage dynamique de la modale
+        document.querySelectorAll('.open-project-modal').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.getElementById('modalProjectTitle').textContent = btn.dataset.title;
+                document.getElementById('modalProjectCategory').textContent = btn.dataset.category;
+                document.getElementById('modalProjectTools').textContent = btn.dataset.tools;
+                document.getElementById('modalProjectMaterial').textContent = btn.dataset.material;
+                document.getElementById('modalProjectDetails').textContent = btn.dataset.details;
+            });
+        });
+    </script>
+</body>
+</html>
